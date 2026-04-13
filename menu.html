@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Explore the Cafe 16 menu — fresh drinks, hearty meals, and delicious desserts crafted for the university community.">
+    <title>Menu — Cafe 16</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- Navigation -->
+    <nav class="navbar scrolled" role="navigation" aria-label="Main navigation">
+        <div class="container">
+            <a href="index.html" class="nav-logo" aria-label="Cafe 16 Home">
+                <span class="logo-icon" aria-hidden="true">16</span>
+                <span>Cafe <strong class="text-gradient">16</strong></span>
+            </a>
+            <div class="nav-links" id="nav-links" role="menubar">
+                <a href="index.html" role="menuitem">Home</a>
+                <a href="menu.html" role="menuitem">Menu</a>
+                <a href="about.html" role="menuitem">About</a>
+                <a href="contact.html" role="menuitem">Contact</a>
+                <div class="nav-cta">
+                    <a href="reservation.html" class="btn btn-primary" role="menuitem">Reserve a Table</a>
+                </div>
+            </div>
+            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false"
+                aria-controls="nav-links">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+        <div class="nav-overlay" id="nav-overlay" aria-hidden="true"></div>
+    </nav>
+
+    <main id="main-content">
+        <!-- Page Hero -->
+        <section class="page-hero" aria-labelledby="menu-heading">
+            <div class="container">
+                <h1 id="menu-heading">Our Menu</h1>
+                <p>Fresh, affordable, and made with love — explore what's cooking today.</p>
+            </div>
+        </section>
+
+        <!-- Menu Section -->
+        <section class="section" aria-label="Menu items">
+            <div class="container">
+                <!-- Filters -->
+                <div class="menu-filters reveal" role="toolbar" aria-label="Filter menu by category">
+                    <button class="filter-btn active" data-filter="all" aria-pressed="true">All Items</button>
+                    <button class="filter-btn" data-filter="drinks" aria-pressed="false">Drinks</button>
+                    <button class="filter-btn" data-filter="food" aria-pressed="false">Food</button>
+                    <button class="filter-btn" data-filter="desserts" aria-pressed="false">Desserts</button>
+                </div>
+
+                <!-- Menu Grid -->
+                <div class="menu-grid" role="list">
+
+                    <!-- DRINKS -->
+                    <article class="menu-card reveal" data-category="drinks" role="listitem">
+                        <div class="menu-card-img">
+                            <span class="emoji-placeholder" aria-hidden="true">☕</span>
+                            <span class="card-category">Drinks</span>
+                        </div>
+                        <div class="menu-card-body">
+                            <h3>Campus Latte</h3>
+                            <p class="menu-description">Smooth double-shot espresso with velvety steamed milk. Add oat
+                                or almond milk for free.</p>
+                            <div class="menu-card-footer">
+                                <span class="price">$4.50</span>
+                                <a href="reservation.html" class="btn btn-primary order-btn">Order</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="menu-card reveal" data-category="drinks" role="listitem">
+                        <div class="menu-card-img">
+                            <span class="emoji-placeholder" aria-hidden="true">🍵</span>
+                            <span class="card-category">Drinks</span>
+                        </div>
+                        <div class="menu-card-body">
+                            <h3>Matcha Oat Latte</h3>
+                            <p class="menu-description">Ceremonial-grade matcha whisked with creamy oat milk and a hint
+                                of vanilla sweetness.</p>
+                            <div class="menu-card-footer">
+                                <span class="price">$5.00</span>
+                                <a href="reservation.html" class="btn btn-primary order-btn">Order</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="menu-card reveal" data-category="drinks" role="listitem">
+                        <div class="menu-card-img">
+                            <span class="emoji-placeholder" aria-hidden="true">🧃</span>
+                            <span class="card-category">Drinks</span>
+                        </div>
+                        <div class="menu-card-body">
+                            <h3>Berry Blast Smoothie</h3>
+                            <p class="menu-description">A refreshing blend of mixed berries, banana, Greek yogurt, and a
+                                splash of honey.</p>
+                            <div class="menu-card-footer">
+                                <span class="price">$5.50</span>
+                                <a href="reservation.html" class="btn btn-primary order-btn">Order</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- FOOD -->
+                    <article class="menu-card reveal" data-category="food" role="listitem">
+                        <div class="menu-card-img">
+                            <span class="emoji-placeholder" aria-hidden="true">🥗</span>
+                            <span class="card-category">Food</span>
+                        </div>
+                        <div class="menu-card-body">
+                            <h3>Scholar's Bowl</h3>
+                            <p class="menu-description">Quinoa, roasted chicken, seasonal veggies, avocado, and creamy
+                                tahini dressing.</p>
+                            <div class="menu-card-footer">
+                                <span class="price">$9.50</span>
+                                <a href="reservation.html" class="btn btn-primary order-btn">Order</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="menu-card reveal" data-category="food" role="listitem">
+                        <div class="menu-card-img">
+                            <span class="emoji-placeholder" aria-hidden="true">🥪</span>
+                            <span class="card-category">Food</span>
+                        </div>
+                        <div class="menu-card-body">
+                            <h3>Classic Club Sandwich</h3>
+                            <p class="menu-description">Triple-stacked with grilled chicken, crispy bacon, lettuce,
+                                tomato, and garlic aioli on toasted sourdough.</p>
+                            <div class="menu-card-footer">
+                                <span class="price">$8.00</span>
+                                <a href="reservation.html" class="btn btn-primary order-btn">Order</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="menu-card reveal" data-category="food" role="listitem">
+                        <div class="menu-card-img">
+                            <span class="emoji-placeholder" aria-hidden="true">🍝</span>
+                            <span class="card-category">Food</span>
+                        </div>
+                        <div class="menu-card-body">
+                            <h3>Pesto Pasta</h3>
+                            <p class="menu-description">Al dente penne tossed in house-made basil pesto with cherry
+                                tomatoes, pine nuts, and parmesan.</p>
+                            <div class="menu-card-footer">
+                                <span class="price">$8.50</span>
+                                <a href="reservation.html" class="btn btn-primary order-btn">Order</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="menu-card reveal" data-category="food" role="listitem">
+                        <div class="menu-card-img">
+                            <span class="emoji-placeholder" aria-hidden="true">🌯</span>
+                            <span class="card-category">Food</span>
+                        </div>
+                        <div class="menu-card-body">
+                            <h3>Falafel Wrap</h3>
+                            <p class="menu-description">Crispy falafel balls, hummus, pickled red onion, and fresh
+                                greens in a warm pita wrap.</p>
+                            <div class="menu-card-footer">
+                                <span class="price">$7.50</span>
+                                <a href="reservation.html" class="btn btn-primary order-btn">Order</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="menu-card reveal" data-category="food" role="listitem">
+                        <div class="menu-card-img">
+                            <span class="emoji-placeholder" aria-hidden="true">🍔</span>
+                            <span class="card-category">Food</span>
+                        </div>
+                        <div class="menu-card-body">
+                            <h3>Campus Burger</h3>
+                            <p class="menu-description">Juicy beef patty with smoked cheddar, caramelized onions, and
+                                our signature BBQ sauce. Served with fries.</p>
+                            <div class="menu-card-footer">
+                                <span class="price">$10.00</span>
+                                <a href="reservation.html" class="btn btn-primary order-btn">Order</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- DESSERTS -->
+                    <article class="menu-card reveal" data-category="desserts" role="listitem">
+                        <div class="menu-card-img">
+                            <span class="emoji-placeholder" aria-hidden="true">🍰</span>
+                            <span class="card-category">Desserts</span>
+                        </div>
+                        <div class="menu-card-body">
+                            <h3>Midnight Brownie</h3>
+                            <p class="menu-description">Rich, fudgy dark chocolate brownie with salted caramel drizzle
+                                and toasted walnuts.</p>
+                            <div class="menu-card-footer">
+                                <span class="price">$5.00</span>
+                                <a href="reservation.html" class="btn btn-primary order-btn">Order</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="menu-card reveal" data-category="desserts" role="listitem">
+                        <div class="menu-card-img">
+                            <span class="emoji-placeholder" aria-hidden="true">🧁</span>
+                            <span class="card-category">Desserts</span>
+                        </div>
+                        <div class="menu-card-body">
+                            <h3>Red Velvet Cupcake</h3>
+                            <p class="menu-description">Moist red velvet sponge topped with luscious cream cheese
+                                frosting. Baked fresh daily.</p>
+                            <div class="menu-card-footer">
+                                <span class="price">$4.00</span>
+                                <a href="reservation.html" class="btn btn-primary order-btn">Order</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="menu-card reveal" data-category="desserts" role="listitem">
+                        <div class="menu-card-img">
+                            <span class="emoji-placeholder" aria-hidden="true">🍪</span>
+                            <span class="card-category">Desserts</span>
+                        </div>
+                        <div class="menu-card-body">
+                            <h3>Chunky Cookie Trio</h3>
+                            <p class="menu-description">Three freshly baked cookies — double chocolate, white choc
+                                cranberry, and classic chocolate chip.</p>
+                            <div class="menu-card-footer">
+                                <span class="price">$3.50</span>
+                                <a href="reservation.html" class="btn btn-primary order-btn">Order</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="menu-card reveal" data-category="desserts" role="listitem">
+                        <div class="menu-card-img">
+                            <span class="emoji-placeholder" aria-hidden="true">🍨</span>
+                            <span class="card-category">Desserts</span>
+                        </div>
+                        <div class="menu-card-body">
+                            <h3>Affogato</h3>
+                            <p class="menu-description">A scoop of creamy vanilla gelato drowned in a shot of our
+                                freshly pulled espresso. Simple perfection.</p>
+                            <div class="menu-card-footer">
+                                <span class="price">$5.50</span>
+                                <a href="reservation.html" class="btn btn-primary order-btn">Order</a>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <section class="section cta-section" aria-labelledby="menu-cta-heading">
+            <div class="container reveal">
+                <h2 id="menu-cta-heading">Craving Something?</h2>
+                <p>Drop by or reserve your table to enjoy our full menu experience.</p>
+                <div class="cta-actions">
+                    <a href="reservation.html" class="btn btn-primary btn-lg">Reserve a Table</a>
+                    <a href="contact.html" class="btn btn-outline btn-lg"
+                        style="border-color:rgba(255,255,255,0.3);color:var(--color-white);">Get Directions</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="nav-logo" aria-label="Cafe 16 Home">
+                        <span class="logo-icon" aria-hidden="true">16</span>
+                        <span>Cafe <strong>16</strong></span>
+                    </a>
+                    <p>Your favorite spot on campus. Serving fresh meals, artisan coffee, and sweet treats since 2016.
+                    </p>
+                </div>
+                <div>
+                    <h4>Quick Links</h4>
+                    <div class="footer-links">
+                        <a href="index.html">Home</a>
+                        <a href="menu.html">Menu</a>
+                        <a href="about.html">About Us</a>
+                        <a href="contact.html">Contact</a>
+                        <a href="reservation.html">Reservations</a>
+                    </div>
+                </div>
+                <div>
+                    <h4>Hours</h4>
+                    <div class="footer-links">
+                        <a href="contact.html">Mon–Fri: 7 AM – 9 PM</a>
+                        <a href="contact.html">Saturday: 8 AM – 8 PM</a>
+                        <a href="contact.html">Sunday: 9 AM – 6 PM</a>
+                    </div>
+                </div>
+                <div>
+                    <h4>Connect</h4>
+                    <div class="footer-links">
+                        <a href="#">Instagram</a>
+                        <a href="#">Twitter / X</a>
+                        <a href="#">Facebook</a>
+                        <a href="#">TikTok</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Cafe 16. All rights reserved.</p>
+                <div class="footer-socials" aria-label="Social media links">
+                    <a href="#" aria-label="Instagram"><svg width="16" height="16" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="2" y="2" width="20" height="20" rx="5" />
+                            <circle cx="12" cy="12" r="5" />
+                            <circle cx="17.5" cy="6.5" r="1.5" />
+                        </svg></a>
+                    <a href="#" aria-label="Twitter"><svg width="16" height="16" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path
+                                d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z" />
+                        </svg></a>
+                    <a href="#" aria-label="Facebook"><svg width="16" height="16" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+                        </svg></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>

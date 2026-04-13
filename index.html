@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The Gold Gym | Train Hard. Stay Gold.</title>
+    <meta name="description"
+        content="The Gold Gym — premium fitness training, personal coaching, and nutrition plans. Join the ultimate gym experience." />
+    <link rel="stylesheet" href="styles.css" />
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet" />
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+</head>
+
+<body>
+
+    <!-- ===================== LOADING SCREEN ===================== -->
+    <div id="loader" class="loader">
+        <div class="loader-inner">
+            <div class="loader-ring"></div>
+            <span class="loader-text">THE GOLD GYM</span>
+        </div>
+    </div>
+
+    <!-- ===================== NAVIGATION ===================== -->
+    <header id="navbar" class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <i class="fas fa-dumbbell"></i>
+                <span>THE GOLD <strong>GYM</strong></span>
+            </a>
+            <nav id="nav-menu" class="nav-menu">
+                <a href="#hero" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#plans" class="nav-link">Plans</a>
+                <a href="#trainers" class="nav-link">Trainers</a>
+                <a href="#testimonials" class="nav-link">Testimonials</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+            <div class="nav-actions">
+                <button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark/light mode">
+                    <i class="fas fa-sun"></i>
+                </button>
+                <a href="#plans" class="btn btn-gold btn-sm">Join Now</a>
+                <button id="nav-toggle" class="nav-toggle" aria-label="Toggle menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ===================== HERO SECTION ===================== -->
+    <section id="hero" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-particles" id="hero-particles"></div>
+        <div class="container hero-content">
+            <span class="hero-badge animate-fade-up">🏆 #1 Premium Fitness Center</span>
+            <h1 class="hero-title animate-fade-up delay-1">
+                Train Hard.<br /><span class="text-gold">Stay Gold.</span>
+            </h1>
+            <p class="hero-subtitle animate-fade-up delay-2">
+                Transform your body, elevate your mind. Join the most elite fitness community
+                and unlock your true potential with world-class trainers and facilities.
+            </p>
+            <div class="hero-buttons animate-fade-up delay-3">
+                <a href="#plans" class="btn btn-gold btn-lg">
+                    <i class="fas fa-bolt"></i> Join Now
+                </a>
+                <a href="#plans" class="btn btn-outline btn-lg">
+                    <i class="fas fa-eye"></i> View Plans
+                </a>
+            </div>
+            <div class="hero-stats animate-fade-up delay-4">
+                <div class="hero-stat">
+                    <span class="hero-stat-number">50+</span>
+                    <span class="hero-stat-label">Equipment</span>
+                </div>
+                <div class="hero-stat">
+                    <span class="hero-stat-number">24/7</span>
+                    <span class="hero-stat-label">Access</span>
+                </div>
+                <div class="hero-stat">
+                    <span class="hero-stat-number">4.9★</span>
+                    <span class="hero-stat-label">Rating</span>
+                </div>
+            </div>
+        </div>
+        <a href="#about" class="scroll-indicator">
+            <span>Scroll Down</span>
+            <i class="fas fa-chevron-down"></i>
+        </a>
+    </section>
+
+    <!-- ===================== ABOUT SECTION ===================== -->
+    <section id="about" class="section about">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">Who We Are</span>
+                <h2 class="section-title">About <span class="text-gold">The Gold Gym</span></h2>
+                <p class="section-subtitle">More than a gym — a lifestyle revolution.</p>
+            </div>
+            <div class="about-grid">
+                <div class="about-content reveal">
+                    <h3>Forged in <span class="text-gold">Strength</span></h3>
+                    <p>
+                        Founded with a vision to create the ultimate fitness experience, The Gold Gym has
+                        grown into a powerhouse of transformation. Our state-of-the-art facility spans
+                        over 20,000 sq ft of premium training space, equipped with the latest technology
+                        and guided by world-class certified trainers.
+                    </p>
+                    <p>
+                        Whether you're a seasoned athlete or just starting your fitness journey, we provide
+                        the environment, expertise, and motivation to help you achieve results you never
+                        thought possible.
+                    </p>
+                    <div class="about-features">
+                        <div class="about-feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Premium Equipment</span>
+                        </div>
+                        <div class="about-feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Certified Trainers</span>
+                        </div>
+                        <div class="about-feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Nutrition Guidance</span>
+                        </div>
+                        <div class="about-feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>24/7 Open Access</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-counters reveal">
+                    <div class="counter-card">
+                        <div class="counter-icon"><i class="fas fa-users"></i></div>
+                        <span class="counter-number" data-target="5000">0</span>
+                        <span class="counter-label">Active Members</span>
+                    </div>
+                    <div class="counter-card">
+                        <div class="counter-icon"><i class="fas fa-user-tie"></i></div>
+                        <span class="counter-number" data-target="35">0</span>
+                        <span class="counter-label">Expert Trainers</span>
+                    </div>
+                    <div class="counter-card">
+                        <div class="counter-icon"><i class="fas fa-calendar-alt"></i></div>
+                        <span class="counter-number" data-target="12">0</span>
+                        <span class="counter-label">Years Experience</span>
+                    </div>
+                    <div class="counter-card">
+                        <div class="counter-icon"><i class="fas fa-trophy"></i></div>
+                        <span class="counter-number" data-target="150">0</span>
+                        <span class="counter-label">Awards Won</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== SERVICES SECTION ===================== -->
+    <section id="services" class="section services">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">What We Offer</span>
+                <h2 class="section-title">Our <span class="text-gold">Services</span></h2>
+                <p class="section-subtitle">Comprehensive programs designed for every fitness level.</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card reveal">
+                    <div class="service-icon-wrap">
+                        <i class="fas fa-dumbbell"></i>
+                    </div>
+                    <h3>Weight Training</h3>
+                    <p>Build muscle and strength with our comprehensive free weights area and guided resistance
+                        programs.</p>
+                    <div class="service-footer">
+                        <span class="service-tag">Popular</span>
+                        <a href="#plans" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="service-card reveal">
+                    <div class="service-icon-wrap">
+                        <i class="fas fa-heartbeat"></i>
+                    </div>
+                    <h3>Cardio Zone</h3>
+                    <p>High-performance treadmills, cycles, and rowing machines for peak cardiovascular fitness.</p>
+                    <div class="service-footer">
+                        <span class="service-tag">Trending</span>
+                        <a href="#plans" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="service-card reveal">
+                    <div class="service-icon-wrap">
+                        <i class="fas fa-running"></i>
+                    </div>
+                    <h3>Personal Training</h3>
+                    <p>One-on-one sessions with certified trainers who tailor programs to your specific goals.</p>
+                    <div class="service-footer">
+                        <span class="service-tag">Premium</span>
+                        <a href="#plans" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="service-card reveal">
+                    <div class="service-icon-wrap">
+                        <i class="fas fa-apple-alt"></i>
+                    </div>
+                    <h3>Diet Plans</h3>
+                    <p>Customized nutrition plans crafted by certified dietitians to complement your fitness routine.
+                    </p>
+                    <div class="service-footer">
+                        <span class="service-tag">Essential</span>
+                        <a href="#plans" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== MEMBERSHIP PLANS ===================== -->
+    <section id="plans" class="section plans">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">Membership</span>
+                <h2 class="section-title">Choose Your <span class="text-gold">Plan</span></h2>
+                <p class="section-subtitle">Flexible plans to fit every budget and fitness goal.</p>
+            </div>
+            <div class="plans-grid">
+                <!-- Basic Plan -->
+                <div class="plan-card reveal">
+                    <div class="plan-header">
+                        <span class="plan-name">Basic</span>
+                        <div class="plan-price">
+                            <span class="plan-currency">$</span>
+                            <span class="plan-amount">29</span>
+                            <span class="plan-period">/month</span>
+                        </div>
+                    </div>
+                    <ul class="plan-features">
+                        <li><i class="fas fa-check"></i> Access to gym floor</li>
+                        <li><i class="fas fa-check"></i> Locker room access</li>
+                        <li><i class="fas fa-check"></i> 2 group classes/week</li>
+                        <li><i class="fas fa-check"></i> Basic fitness assessment</li>
+                        <li class="disabled"><i class="fas fa-times"></i> Personal trainer</li>
+                        <li class="disabled"><i class="fas fa-times"></i> Diet consultation</li>
+                        <li class="disabled"><i class="fas fa-times"></i> Spa & sauna access</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-outline btn-block">Get Started</a>
+                </div>
+                <!-- Pro Plan (Recommended) -->
+                <div class="plan-card recommended reveal">
+                    <div class="plan-badge">🔥 Most Popular</div>
+                    <div class="plan-header">
+                        <span class="plan-name">Pro</span>
+                        <div class="plan-price">
+                            <span class="plan-currency">$</span>
+                            <span class="plan-amount">59</span>
+                            <span class="plan-period">/month</span>
+                        </div>
+                    </div>
+                    <ul class="plan-features">
+                        <li><i class="fas fa-check"></i> Full gym access 24/7</li>
+                        <li><i class="fas fa-check"></i> Locker + towel service</li>
+                        <li><i class="fas fa-check"></i> Unlimited group classes</li>
+                        <li><i class="fas fa-check"></i> Monthly fitness assessment</li>
+                        <li><i class="fas fa-check"></i> 2 PT sessions/month</li>
+                        <li><i class="fas fa-check"></i> Basic diet plan</li>
+                        <li class="disabled"><i class="fas fa-times"></i> Spa & sauna access</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-gold btn-block">Get Started</a>
+                </div>
+                <!-- Elite Plan -->
+                <div class="plan-card reveal">
+                    <div class="plan-header">
+                        <span class="plan-name">Elite</span>
+                        <div class="plan-price">
+                            <span class="plan-currency">$</span>
+                            <span class="plan-amount">99</span>
+                            <span class="plan-period">/month</span>
+                        </div>
+                    </div>
+                    <ul class="plan-features">
+                        <li><i class="fas fa-check"></i> Full gym access 24/7</li>
+                        <li><i class="fas fa-check"></i> VIP locker + amenities</li>
+                        <li><i class="fas fa-check"></i> Unlimited everything</li>
+                        <li><i class="fas fa-check"></i> Weekly assessments</li>
+                        <li><i class="fas fa-check"></i> Unlimited PT sessions</li>
+                        <li><i class="fas fa-check"></i> Custom diet plan</li>
+                        <li><i class="fas fa-check"></i> Full spa & sauna</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-outline btn-block">Get Started</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== TRAINERS SECTION ===================== -->
+    <section id="trainers" class="section trainers">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">Our Team</span>
+                <h2 class="section-title">Expert <span class="text-gold">Trainers</span></h2>
+                <p class="section-subtitle">Meet the professionals who'll guide your transformation.</p>
+            </div>
+            <div class="trainers-grid">
+                <div class="trainer-card slide-left">
+                    <div class="trainer-img">
+                        <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=400&h=500&fit=crop&crop=face"
+                            alt="Marcus Steel" />
+                        <div class="trainer-overlay">
+                            <div class="trainer-socials">
+                                <a href="#"><i class="fab fa-instagram"></i></a>
+                                <a href="#"><i class="fab fa-twitter"></i></a>
+                                <a href="#"><i class="fab fa-linkedin"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="trainer-info">
+                        <h4>Marcus Steel</h4>
+                        <span>Strength & Conditioning</span>
+                    </div>
+                </div>
+                <div class="trainer-card slide-left">
+                    <div class="trainer-img">
+                        <img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=400&h=500&fit=crop&crop=face"
+                            alt="Sarah Johnson" />
+                        <div class="trainer-overlay">
+                            <div class="trainer-socials">
+                                <a href="#"><i class="fab fa-instagram"></i></a>
+                                <a href="#"><i class="fab fa-twitter"></i></a>
+                                <a href="#"><i class="fab fa-linkedin"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="trainer-info">
+                        <h4>Sarah Johnson</h4>
+                        <span>Yoga & Flexibility</span>
+                    </div>
+                </div>
+                <div class="trainer-card slide-left">
+                    <div class="trainer-img">
+                        <img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?w=400&h=500&fit=crop&crop=face"
+                            alt="David Chen" />
+                        <div class="trainer-overlay">
+                            <div class="trainer-socials">
+                                <a href="#"><i class="fab fa-instagram"></i></a>
+                                <a href="#"><i class="fab fa-twitter"></i></a>
+                                <a href="#"><i class="fab fa-linkedin"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="trainer-info">
+                        <h4>David Chen</h4>
+                        <span>Personal Training</span>
+                    </div>
+                </div>
+                <div class="trainer-card slide-left">
+                    <div class="trainer-img">
+                        <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?w=400&h=500&fit=crop&crop=face"
+                            alt="Emma Rodriguez" />
+                        <div class="trainer-overlay">
+                            <div class="trainer-socials">
+                                <a href="#"><i class="fab fa-instagram"></i></a>
+                                <a href="#"><i class="fab fa-twitter"></i></a>
+                                <a href="#"><i class="fab fa-linkedin"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="trainer-info">
+                        <h4>Emma Rodriguez</h4>
+                        <span>Nutrition & Cardio</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== TESTIMONIALS SECTION ===================== -->
+    <section id="testimonials" class="section testimonials">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">Success Stories</span>
+                <h2 class="section-title">What Our <span class="text-gold">Members</span> Say</h2>
+                <p class="section-subtitle">Real results, real transformations.</p>
+            </div>
+            <div class="testimonial-slider reveal">
+                <div class="testimonial-track" id="testimonial-track">
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">"The Gold Gym transformed my life. I lost 30 lbs in 4 months and
+                            gained confidence I never knew I had. The trainers are absolutely phenomenal!"</p>
+                        <div class="testimonial-author">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=80&h=80&fit=crop&crop=face"
+                                alt="Jake Mitchell" />
+                            <div>
+                                <h5>Jake Mitchell</h5>
+                                <span>Member since 2022</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">"Best gym I've ever been to. The equipment is top-notch, the
+                            atmosphere is motivating, and the community here is like a second family."</p>
+                        <div class="testimonial-author">
+                            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=80&h=80&fit=crop&crop=face"
+                                alt="Lisa Wong" />
+                            <div>
+                                <h5>Lisa Wong</h5>
+                                <span>Member since 2021</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">"The personal training program here is world-class. My trainer
+                            pushed me beyond limits I didn't know I had. Worth every penny!"</p>
+                        <div class="testimonial-author">
+                            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=80&h=80&fit=crop&crop=face"
+                                alt="Ryan Brooks" />
+                            <div>
+                                <h5>Ryan Brooks</h5>
+                                <span>Member since 2023</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">"From the diet plans to the one-on-one coaching, everything is
+                            tailored to perfection. I've never felt stronger or healthier!"</p>
+                        <div class="testimonial-author">
+                            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=80&h=80&fit=crop&crop=face"
+                                alt="Amanda Chen" />
+                            <div>
+                                <h5>Amanda Chen</h5>
+                                <span>Member since 2023</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-controls">
+                    <button id="test-prev" class="test-btn" aria-label="Previous testimonial"><i
+                            class="fas fa-chevron-left"></i></button>
+                    <div class="testimonial-dots" id="testimonial-dots"></div>
+                    <button id="test-next" class="test-btn" aria-label="Next testimonial"><i
+                            class="fas fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== CONTACT SECTION ===================== -->
+    <section id="contact" class="section contact">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">Get In Touch</span>
+                <h2 class="section-title">Contact <span class="text-gold">Us</span></h2>
+                <p class="section-subtitle">Ready to start your transformation? Reach out today.</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-form-wrap reveal">
+                    <form id="contact-form" class="contact-form" novalidate>
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <div class="input-wrap">
+                                <i class="fas fa-user"></i>
+                                <input type="text" id="name" name="name" placeholder="Enter your name" required />
+                            </div>
+                            <span class="error-msg" id="name-error"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <div class="input-wrap">
+                                <i class="fas fa-envelope"></i>
+                                <input type="email" id="email" name="email" placeholder="Enter your email" required />
+                            </div>
+                            <span class="error-msg" id="email-error"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Your Message</label>
+                            <div class="input-wrap textarea-wrap">
+                                <i class="fas fa-comment"></i>
+                                <textarea id="message" name="message" rows="5"
+                                    placeholder="Tell us about your fitness goals..." required></textarea>
+                            </div>
+                            <span class="error-msg" id="message-error"></span>
+                        </div>
+                        <button type="submit" class="btn btn-gold btn-block btn-lg">
+                            <i class="fas fa-paper-plane"></i> Send Message
+                        </button>
+                        <div id="form-success" class="form-success hidden">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Message sent successfully! We'll get back to you soon.</span>
+                        </div>
+                    </form>
+                </div>
+                <div class="contact-info reveal">
+                    <div class="contact-info-card">
+                        <div class="contact-info-icon"><i class="fas fa-map-marker-alt"></i></div>
+                        <div>
+                            <h4>Visit Us</h4>
+                            <p>123 Gold Street, Fitness District<br />New York, NY 10001</p>
+                        </div>
+                    </div>
+                    <div class="contact-info-card">
+                        <div class="contact-info-icon"><i class="fas fa-phone"></i></div>
+                        <div>
+                            <h4>Call Us</h4>
+                            <p>+1 (555) 123-4567</p>
+                        </div>
+                    </div>
+                    <div class="contact-info-card">
+                        <div class="contact-info-icon"><i class="fas fa-envelope"></i></div>
+                        <div>
+                            <h4>Email Us</h4>
+                            <p>info@thegoldgym.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-info-card">
+                        <div class="contact-info-icon"><i class="fas fa-clock"></i></div>
+                        <div>
+                            <h4>Working Hours</h4>
+                            <p>Open 24/7 — Never Stop Grinding</p>
+                        </div>
+                    </div>
+                    <!-- Embedded Google Map -->
+                    <div class="map-container">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.215710791197!2d-73.9878531!3d40.7484405!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c259a9b3117469%3A0xd134e199a405a163!2sEmpire%20State%20Building!5e0!3m2!1sen!2sus!4v1700000000000!5m2!1sen!2sus"
+                            width="100%" height="250" style="border:0; border-radius: 12px;" allowfullscreen=""
+                            loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="The Gold Gym Location">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="logo">
+                        <i class="fas fa-dumbbell"></i>
+                        <span>THE GOLD <strong>GYM</strong></span>
+                    </a>
+                    <p>Transform your body, elevate your spirit. The Gold Gym is your partner in the journey to
+                        greatness.</p>
+                    <div class="footer-socials">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                        <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <a href="#about">About Us</a>
+                    <a href="#services">Services</a>
+                    <a href="#plans">Membership</a>
+                    <a href="#trainers">Trainers</a>
+                    <a href="#contact">Contact</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Programs</h4>
+                    <a href="#">Weight Training</a>
+                    <a href="#">Cardio Fitness</a>
+                    <a href="#">Personal Training</a>
+                    <a href="#">Yoga Classes</a>
+                    <a href="#">Nutrition Plans</a>
+                </div>
+                <div class="footer-newsletter">
+                    <h4>Stay Updated</h4>
+                    <p>Subscribe for fitness tips and exclusive offers.</p>
+                    <form class="newsletter-form" onsubmit="event.preventDefault()">
+                        <input type="email" placeholder="Your email" aria-label="Newsletter email" />
+                        <button type="submit"><i class="fas fa-arrow-right"></i></button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 The Gold Gym. All Rights Reserved.</p>
+                <p>Designed with <i class="fas fa-heart text-gold"></i> for fitness enthusiasts.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===================== CHATBASE CHATBOT ===================== -->
+    <!-- Chatbase embed configuration -->
+    <script>
+        window.embeddedChatbotConfig = {
+            chatbotId: "s7mcc5OCNm92JZgRAoa8O",
+            domain: "www.chatbase.co"
+        };
+
+        // --- USER IDENTITY (Client-Side) ---
+        // Call this after getting the JWT token from your server:
+        // const token = await getUserToken(); // Fetch token from your backend
+        // window.chatbase('identify', { token });
+        //
+        // --- SERVER-SIDE TOKEN GENERATION (Node.js example) ---
+        // const jwt = require('jsonwebtoken');
+        // const secret = process.env.CHATBOT_IDENTITY_SECRET;
+        // const user = await getSignedInUser();
+        // const token = jwt.sign(
+        //     { user_id: user.id, email: user.email, stripe_accounts: user.stripe_accounts },
+        //     secret,
+        //     { expiresIn: '1h' }
+        // );
+    </script>
+    <script src="https://www.chatbase.co/embed.min.js" chatbotId="s7mcc5OCNm92JZgRAoa8O" domain="www.chatbase.co" defer></script>
+
+    <!-- ===================== SCROLL TO TOP BUTTON ===================== -->
+    <button id="scroll-top" class="scroll-top" aria-label="Scroll to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
